@@ -1,0 +1,999 @@
+/*
+ * TryItOn admin screens. Scoped under .tryiton-admin, .tryiton-header or plugin-specific class names.
+ * Accents follow the WordPress admin color scheme (--wp-admin-theme-color), so the screens feel native in any scheme.
+ */
+
+.tryiton-admin,
+.tryiton-header {
+	--tio-accent: var(--wp-admin-theme-color, #3858e9);
+	--tio-text: #1e1e1e;
+	--tio-muted: #646970;
+	--tio-border: #dcdcde;
+	--tio-divider: #f0f0f1;
+	--tio-surface: #fff;
+	--tio-subtle: #f6f7f7;
+	--tio-radius: 12px;
+	--tio-brand: #053369;
+	--tio-width: 1120px;
+}
+
+/* Header bar and page title */
+
+.tryiton-header {
+	display: flex;
+	align-items: center;
+	height: 56px;
+	margin: 0 0 0 -20px;
+	padding: 0 24px;
+	background: var(--tio-surface);
+	border-bottom: 1px solid var(--tio-border);
+}
+
+.tryiton-header__brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--tio-text);
+}
+
+.tryiton-header__mark.dashicons {
+	width: 28px;
+	height: 28px;
+	border-radius: 8px;
+	background: var(--tio-brand);
+	color: #fff;
+	font-size: 16px;
+	line-height: 28px;
+	text-align: center;
+}
+
+.tryiton-admin {
+	max-width: var(--tio-width);
+	color: var(--tio-text);
+}
+
+.tryiton-admin .tryiton-title {
+	margin: 24px 0 4px;
+	padding: 0;
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.tryiton-subtitle {
+	margin: 0 0 8px;
+	max-width: 720px;
+	font-size: 14px;
+	color: var(--tio-muted);
+}
+
+.tryiton-lead {
+	font-size: 15px;
+	max-width: 680px;
+}
+
+.tryiton-footnote {
+	color: var(--tio-muted);
+}
+
+/* Settings sections: description on the left, card on the right */
+
+.tryiton-section {
+	display: grid;
+	grid-template-columns: 260px minmax(0, 1fr);
+	gap: 32px;
+	align-items: start;
+	padding: 28px 0;
+	border-top: 1px solid var(--tio-border);
+}
+
+.tryiton-form > .tryiton-section:first-of-type,
+.tryiton-admin > .tryiton-form:first-of-type .tryiton-section:first-of-type {
+	border-top: 0;
+}
+
+.tryiton-section__intro h2 {
+	margin: 0 0 6px;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.tryiton-section__intro p {
+	margin: 0;
+	color: var(--tio-muted);
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+.tryiton-section__card,
+.tryiton-panel {
+	background: var(--tio-surface);
+	border: 1px solid var(--tio-border);
+	border-radius: var(--tio-radius);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	overflow: hidden;
+}
+
+/* Rows inside cards */
+
+.tryiton-row {
+	padding: 16px 20px;
+	border-top: 1px solid var(--tio-divider);
+}
+
+.tryiton-section__card > .tryiton-row:first-child,
+.tryiton-panel__title + .tryiton-row {
+	border-top: 0;
+}
+
+.tryiton-row--switch {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 24px;
+}
+
+.tryiton-row--actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+}
+
+.tryiton-row__label {
+	display: block;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--tio-text);
+}
+
+.tryiton-row__help {
+	margin: 4px 0 0;
+	color: var(--tio-muted);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.tryiton-field {
+	display: grid;
+	grid-template-columns: 200px minmax(0, 1fr);
+	gap: 8px 24px;
+	align-items: start;
+}
+
+.tryiton-field > .tryiton-row__label {
+	padding-top: 6px;
+	font-weight: 500;
+}
+
+.tryiton-field__control .description {
+	margin: 6px 0 0;
+	color: var(--tio-muted);
+}
+
+.tryiton-field__control select,
+.tryiton-field__control input[type="text"],
+.tryiton-field__control input[type="password"] {
+	max-width: 100%;
+}
+
+.tryiton-reveal[hidden],
+.tryiton-nl-keys[hidden],
+[data-tryiton-only][hidden] {
+	display: none;
+}
+
+.tryiton-reveal .tryiton-checklist {
+	margin-top: 12px;
+}
+
+.tryiton-number input[type="number"] {
+	width: 96px;
+}
+
+.tryiton-number span {
+	margin-left: 6px;
+	color: var(--tio-muted);
+}
+
+.tryiton-callout {
+	margin: 16px 20px 0;
+	padding: 10px 12px;
+	border-radius: 8px;
+	background: var(--tio-subtle);
+	font-size: 13px;
+}
+
+.tryiton-callout.is-warning {
+	background: #fcf9e8;
+	color: #614a00;
+}
+
+.tryiton-locked {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px;
+	margin: 8px 0 0;
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: var(--tio-subtle);
+	color: var(--tio-muted);
+	font-size: 12px;
+}
+
+.tryiton-locked .dashicons {
+	width: 14px;
+	height: 14px;
+	font-size: 14px;
+}
+
+.tryiton-locked a {
+	color: var(--tio-accent);
+	font-weight: 500;
+}
+
+/* Switch */
+
+.tryiton-switch {
+	position: relative;
+	flex-shrink: 0;
+	width: 40px;
+	height: 22px;
+	margin-top: 2px;
+}
+
+.tryiton-switch input[type="checkbox"] {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.tryiton-switch__track {
+	position: absolute;
+	inset: 0;
+	border-radius: 999px;
+	background: #c3c4c7;
+	transition: background 0.15s ease;
+}
+
+.tryiton-switch__track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+	transition: transform 0.15s ease;
+}
+
+.tryiton-switch input:checked + .tryiton-switch__track {
+	background: var(--tio-accent);
+}
+
+.tryiton-switch input:checked + .tryiton-switch__track::after {
+	transform: translateX(18px);
+}
+
+.tryiton-switch input:focus-visible + .tryiton-switch__track {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--tio-accent);
+}
+
+.tryiton-switch input:disabled {
+	cursor: not-allowed;
+}
+
+.tryiton-switch input:disabled + .tryiton-switch__track {
+	opacity: 0.45;
+}
+
+/* Segmented control (radios, or links in the dashboard range picker) */
+
+.tryiton-segmented {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 2px;
+	padding: 3px;
+	border: 1px solid var(--tio-border);
+	border-radius: 10px;
+	background: var(--tio-subtle);
+}
+
+.tryiton-segmented label {
+	position: relative;
+	margin: 0;
+}
+
+.tryiton-segmented input[type="radio"] {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+}
+
+.tryiton-segmented span,
+.tryiton-segmented a {
+	display: inline-block;
+	padding: 6px 14px;
+	border-radius: 7px;
+	color: var(--tio-text);
+	font-size: 13px;
+	line-height: 1.4;
+	text-decoration: none;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.tryiton-segmented span:hover,
+.tryiton-segmented a:hover {
+	background: rgba(0, 0, 0, 0.04);
+	color: var(--tio-text);
+}
+
+.tryiton-segmented input:checked + span,
+.tryiton-segmented a.is-current {
+	background: var(--tio-surface);
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+	color: var(--tio-accent);
+	font-weight: 600;
+}
+
+.tryiton-segmented input:focus-visible + span,
+.tryiton-segmented a:focus-visible {
+	outline: 2px solid var(--tio-accent);
+	outline-offset: 1px;
+	box-shadow: none;
+}
+
+/* Save bar */
+
+/* Just the button under the form until something changes; then a floating bar that says so and offers Discard. */
+.tryiton-savebar {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 8px 0 24px;
+	border: 1px solid transparent;
+	border-radius: var(--tio-radius);
+	transition: background-color 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.tryiton-savebar.is-dirty {
+	position: sticky;
+	bottom: 16px;
+	z-index: 20;
+	justify-content: flex-end;
+	padding: 12px 16px;
+	border-color: var(--tio-border);
+	background: rgba(255, 255, 255, 0.96);
+	box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+.tryiton-savebar__status {
+	margin-right: auto;
+	color: var(--tio-muted);
+}
+
+.tryiton-savebar__status::before {
+	content: "";
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	margin-right: 8px;
+	border-radius: 50%;
+	background: #dba617;
+	vertical-align: 1px;
+}
+
+.tryiton-savebar__status[hidden],
+.tryiton-savebar__discard[hidden] {
+	display: none;
+}
+
+.tryiton-default-submit {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	border: 0;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+}
+
+/* Cards (dashboard, billing, wizard) */
+
+.tryiton-admin .tryiton-card {
+	background: var(--tio-surface);
+	border: 1px solid var(--tio-border);
+	border-radius: var(--tio-radius);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	padding: 20px 24px;
+	margin: 16px 0;
+	box-sizing: border-box;
+}
+
+.tryiton-admin .tryiton-card h2 {
+	margin-top: 0;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.tryiton-dashboard .tryiton-card h3 {
+	margin: 16px 0 4px;
+	color: var(--tio-muted);
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+.tryiton-interval {
+	margin: 16px 0;
+}
+
+.tryiton-saving {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: color-mix(in srgb, var(--tio-accent) 12%, #fff);
+	color: var(--tio-accent);
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 18px;
+	vertical-align: 1px;
+}
+
+/* Inside the Monthly / Yearly toggle: undo the segment padding that every span there gets. */
+.tryiton-segmented a .tryiton-saving {
+	margin-left: 6px;
+	padding: 0 7px;
+	border-radius: 999px;
+	cursor: inherit;
+}
+
+.tryiton-segmented a.is-current .tryiton-saving {
+	background: var(--tio-accent);
+	color: #fff;
+}
+
+.tryiton-admin .button.delete {
+	border-color: #d63638;
+	color: #d63638;
+}
+
+.tryiton-admin .button.delete:hover {
+	background: #fcf0f1;
+	border-color: #b32d2e;
+	color: #b32d2e;
+}
+
+.tryiton-advanced {
+	margin-top: 16px;
+}
+
+.tryiton-advanced summary {
+	cursor: pointer;
+	color: var(--tio-accent);
+}
+
+/* Dashboard */
+
+.tryiton-range {
+	margin: 16px 0 0;
+}
+
+.tryiton-dashboard {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 16px;
+	align-items: start;
+}
+
+.tryiton-tiles {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 16px;
+	margin: 16px 0;
+}
+
+.tryiton-admin .tryiton-tile {
+	margin: 0;
+}
+
+.tryiton-tile-label {
+	display: block;
+	color: var(--tio-muted);
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+.tryiton-tile-value {
+	display: block;
+	margin-top: 8px;
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.1;
+	font-variant-numeric: tabular-nums;
+}
+
+.tryiton-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0 16px;
+}
+
+.tryiton-span-2 {
+	grid-column: span 2;
+}
+
+.tryiton-columns {
+	display: flex;
+	align-items: flex-end;
+	gap: 3px;
+	height: 160px;
+	border-bottom: 1px solid var(--tio-border);
+}
+
+.tryiton-column {
+	flex: 1;
+	min-height: 1px;
+	background: var(--tio-accent);
+	border-radius: 3px 3px 0 0;
+	opacity: 0.85;
+}
+
+.tryiton-column:hover {
+	opacity: 1;
+}
+
+.tryiton-bars {
+	margin: 0 0 12px;
+}
+
+.tryiton-bars li {
+	display: grid;
+	grid-template-columns: 160px 1fr 60px;
+	align-items: center;
+	gap: 12px;
+	margin: 8px 0;
+}
+
+.tryiton-bar-label {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.tryiton-bar-track {
+	background: var(--tio-divider);
+	border-radius: 999px;
+	height: 8px;
+}
+
+.tryiton-bar {
+	display: block;
+	height: 8px;
+	border-radius: 999px;
+	background: var(--tio-accent);
+}
+
+.tryiton-bar-value {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.tryiton-empty {
+	margin: 8px 0;
+	padding: 24px;
+	border: 1px dashed var(--tio-border);
+	border-radius: 8px;
+	color: var(--tio-muted);
+	text-align: center;
+}
+
+.tryiton-credits-number {
+	margin: 0 0 4px;
+}
+
+.tryiton-credits-number strong {
+	font-size: 32px;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.tryiton-facts {
+	margin: 0 0 16px;
+	color: var(--tio-muted);
+}
+
+/* Billing */
+
+.tryiton-plans {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+	gap: 16px;
+}
+
+.tryiton-admin .tryiton-plan {
+	margin: 0;
+	position: relative;
+	overflow: visible;
+	display: flex;
+	flex-direction: column;
+}
+
+.tryiton-plan h3 {
+	margin: 0 0 4px;
+	font-size: 16px;
+}
+
+.tryiton-plans-note {
+	margin: 0 0 4px;
+	color: var(--tio-muted);
+}
+
+.tryiton-admin .tryiton-plan-description {
+	margin: 0 0 12px;
+	color: var(--tio-muted);
+	font-size: 13px;
+}
+
+.tryiton-plan.is-popular {
+	border-color: var(--tio-accent);
+	box-shadow: 0 0 0 1px var(--tio-accent);
+}
+
+.tryiton-badge {
+	position: absolute;
+	top: -10px;
+	right: 12px;
+	background: var(--tio-accent);
+	color: #fff;
+	border-radius: 999px;
+	padding: 2px 10px;
+	font-size: 11px;
+	font-weight: 600;
+}
+
+.tryiton-admin .tryiton-plan .tryiton-price {
+	margin: 0;
+	color: var(--tio-muted);
+}
+
+.tryiton-price strong {
+	color: var(--tio-text);
+	font-size: 26px;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+}
+
+.tryiton-admin .tryiton-price-note {
+	margin: 2px 0 0;
+	color: var(--tio-muted);
+	font-size: 12px;
+}
+
+.tryiton-admin .tryiton-allowance {
+	margin: 16px 0 0;
+	padding-top: 16px;
+	border-top: 1px solid var(--tio-divider);
+	font-weight: 600;
+}
+
+.tryiton-admin .tryiton-features {
+	flex: 1;
+	margin: 12px 0 20px;
+	padding: 0;
+	list-style: none;
+}
+
+.tryiton-features li {
+	position: relative;
+	margin: 0 0 8px;
+	padding-left: 24px;
+}
+
+/* A check mark drawn with two borders, in the accent colour. */
+.tryiton-features li::before {
+	content: "";
+	position: absolute;
+	top: 4px;
+	left: 4px;
+	width: 5px;
+	height: 10px;
+	border: solid var(--tio-accent);
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+}
+
+.tryiton-plan-action p,
+.tryiton-plan-action form {
+	margin: 0;
+}
+
+.tryiton-trial-note {
+	font-weight: 600;
+}
+
+/* Button style form and preview */
+
+.tryiton-style-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 360px;
+	gap: 24px;
+	align-items: start;
+	margin-top: 24px;
+}
+
+.tryiton-style-form {
+	display: grid;
+	gap: 16px;
+}
+
+.tryiton-panel__title {
+	margin: 0;
+	padding: 16px 20px 4px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.tryiton-panel .tryiton-field {
+	grid-template-columns: 140px minmax(0, 1fr);
+}
+
+.tryiton-preview-wrap {
+	position: sticky;
+	top: 48px;
+}
+
+.tryiton-preview-label {
+	margin: 0 0 8px;
+	color: var(--tio-muted);
+	font-size: 12px;
+	font-weight: 500;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+.tryiton-preview {
+	background: var(--tio-surface);
+	border: 1px solid var(--tio-border);
+	border-radius: var(--tio-radius);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	padding: 20px;
+}
+
+.tryiton-preview button svg {
+	flex-shrink: 0;
+}
+
+.tryiton-mock__image {
+	position: relative;
+	aspect-ratio: 4 / 3;
+	border-radius: 8px;
+	background: linear-gradient(135deg, #eceef1, #cfd4dc);
+}
+
+.tryiton-mock__info {
+	padding-top: 16px;
+}
+
+.tryiton-mock__line {
+	display: block;
+	height: 8px;
+	margin: 0 0 8px;
+	border-radius: 4px;
+	background: #ececec;
+}
+
+.tryiton-mock__line.is-title {
+	width: 75%;
+	height: 14px;
+	background: #d9d9d9;
+}
+
+.tryiton-mock__line.is-price {
+	width: 30%;
+	height: 12px;
+	margin-bottom: 14px;
+	background: #d9d9d9;
+}
+
+.tryiton-mock__line.is-short {
+	width: 55%;
+}
+
+.tryiton-mock__cart {
+	display: block;
+	margin-top: 16px;
+	padding: 10px;
+	border-radius: 4px;
+	background: #1e1e1e;
+	color: #fff;
+	font-size: 13px;
+	text-align: center;
+}
+
+.tryiton-mock__button {
+	display: flex;
+	margin-top: 10px;
+}
+
+.tryiton-category-pair select:empty {
+	display: none;
+}
+
+.tryiton-checklist {
+	max-height: 220px;
+	max-width: 420px;
+	margin: 0;
+	padding: 6px 12px;
+	overflow: auto;
+	border: 1px solid var(--tio-border);
+	border-radius: 8px;
+	background: var(--tio-surface);
+}
+
+.tryiton-checklist li {
+	margin: 6px 0;
+}
+
+.tryiton-checklist .count {
+	color: var(--tio-muted);
+}
+
+/* Wizard */
+
+.tryiton-wizard {
+	max-width: 960px;
+}
+
+.tryiton-steps {
+	display: flex;
+	gap: 8px;
+	list-style: none;
+	margin: 20px 0;
+	padding: 0;
+	counter-reset: step;
+}
+
+.tryiton-steps li {
+	flex: 1;
+	margin: 0;
+	padding: 10px 4px;
+	border-bottom: 3px solid var(--tio-border);
+	color: var(--tio-muted);
+	font-size: 13px;
+	text-align: center;
+	counter-increment: step;
+}
+
+.tryiton-steps li::before {
+	content: counter(step) ". ";
+}
+
+.tryiton-steps li.is-done {
+	border-color: var(--tio-accent);
+	color: var(--tio-text);
+	opacity: 0.6;
+}
+
+.tryiton-steps li.is-current {
+	border-color: var(--tio-accent);
+	color: var(--tio-text);
+	font-weight: 600;
+}
+
+/* Wizard rows sit straight in the card; rows inside the button panels keep their own padding. */
+.tryiton-wizard-card .tryiton-row {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.tryiton-wizard-card .tryiton-panel .tryiton-row {
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+.tryiton-choices {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 8px;
+}
+
+.tryiton-choice {
+	border: 1px solid var(--tio-border);
+	border-radius: 8px;
+	padding: 12px 14px;
+	background: var(--tio-surface);
+	cursor: pointer;
+}
+
+.tryiton-choice:has(input:checked) {
+	border-color: var(--tio-accent);
+	box-shadow: 0 0 0 1px var(--tio-accent);
+}
+
+.tryiton-wizard-actions .button-link {
+	margin-left: 12px;
+}
+
+/* Product editor and list */
+
+#tryiton_product_data .tryiton-image-field img {
+	display: block;
+	max-width: 120px;
+	max-height: 120px;
+	margin-bottom: 8px;
+}
+
+#tryiton_product_data .tryiton-image-field img[hidden],
+#tryiton_product_data .tryiton-image-field button[hidden] {
+	display: none;
+}
+
+.tryiton-status.is-on {
+	color: #008a20;
+}
+
+.tryiton-status.is-off {
+	color: #646970;
+}
+
+.column-tryiton {
+	width: 90px;
+}
+
+/* Narrow screens */
+
+@media (max-width: 1100px) {
+	.tryiton-section {
+		grid-template-columns: 1fr;
+		gap: 12px;
+	}
+}
+
+@media (max-width: 960px) {
+	.tryiton-dashboard,
+	.tryiton-style-layout,
+	.tryiton-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.tryiton-span-2 {
+		grid-column: auto;
+	}
+
+	.tryiton-preview-wrap {
+		position: static;
+	}
+}
+
+@media (max-width: 782px) {
+	.tryiton-header {
+		margin-left: -10px;
+		padding: 0 12px;
+	}
+
+	.tryiton-field,
+	.tryiton-panel .tryiton-field {
+		grid-template-columns: 1fr;
+	}
+
+	.tryiton-field > .tryiton-row__label {
+		padding-top: 0;
+	}
+}

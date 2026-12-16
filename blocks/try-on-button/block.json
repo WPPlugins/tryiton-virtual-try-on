@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tryiton/try-on-button",
+	"version": "1.0.0",
+	"title": "Virtual try-on button",
+	"category": "woocommerce",
+	"icon": "camera",
+	"description": "Shows the TryItOn virtual try-on button for the current product.",
+	"keywords": [ "try on", "virtual", "tryiton" ],
+	"textdomain": "tryiton-virtual-try-on",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"productId": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"blockHooks": {
+		"woocommerce/add-to-cart-form": "after"
+	},
+	"editorScript": "file:./editor.js"
+}

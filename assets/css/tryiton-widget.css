@@ -1,0 +1,62 @@
+/* GENERATED from tryiton/shared/widget/widget.css by tryiton/shared/sync.mjs. Do not edit here. */
+.tryiton-wrapper {
+  margin: 12px 0;
+  box-sizing: border-box;
+}
+
+.tryiton-btn {
+  font-family: inherit;
+  letter-spacing: 0.01em;
+  text-align: center;
+  vertical-align: middle;
+  user-select: none;
+  -webkit-user-select: none;
+  white-space: nowrap;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.tryiton-btn:focus-visible {
+  outline: 3px solid rgba(5, 51, 105, 0.4);
+  outline-offset: 2px;
+}
+
+.tryiton-overlay-btn {
+  font-family: inherit;
+  white-space: nowrap;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.tryiton-overlay-btn:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.85);
+  outline-offset: 2px;
+}
+
+.tryiton-overlay-btn svg {
+  flex-shrink: 0;
+}
+
+.tryiton-btn svg {
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+/* The fallback fonts for Japanese and Korean have a taller normal line height than Latin fonts, which makes the button
+   taller than the same button in English. A fixed value keeps its height independent of the font. */
+.tryiton-btn:lang(ja),
+.tryiton-btn:lang(ko),
+.tryiton-overlay-btn:lang(ja),
+.tryiton-overlay-btn:lang(ko) {
+  line-height: 1.15;
+}
+
+.tryiton-overlay {
+  animation: tryiton-fade-in 0.2s ease;
+}
+
+@keyframes tryiton-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

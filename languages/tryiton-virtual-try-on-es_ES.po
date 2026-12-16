@@ -1,0 +1,1725 @@
+# Copyright (C) 2026 TryItOn
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: TryItOn\n"
+"Last-Translator: TryItOn\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-14T10:37:46+00:00\n"
+"POT-Creation-Date: 2026-12-14T10:37:46+00:00\n"
+"Project-Id-Version: TryItOn – Virtual Try-On for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tryiton-virtual-try-on\n"
+"X-Domain: tryiton-virtual-try-on\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: tryiton-virtual-try-on.php:3
+msgid "TryItOn – Virtual Try-On for WooCommerce"
+msgstr "TryItOn: probador virtual para WooCommerce"
+
+#. Description of the plugin
+#: tryiton-virtual-try-on.php:4
+msgid "Let shoppers see your clothes, glasses, shoes and jewelry on themselves with one photo, right on the product page."
+msgstr "Deje que sus clientes se vean la ropa, las gafas, el calzado y las joyas con una sola foto, justo en la página de producto."
+
+#. Author of the plugin
+#: tryiton-virtual-try-on.php:11
+#: src/Admin/AdminUi.php:169
+#: src/Admin/Menu.php:76
+msgid "TryItOn"
+msgstr "TryItOn"
+
+#. Author URI of the plugin
+#: tryiton-virtual-try-on.php:12
+msgid "https://tryiton.now"
+msgstr "https://tryiton.now"
+
+#: src/Admin/AdminUi.php:52
+msgid "You do not have permission to manage TryItOn."
+msgstr "No tiene permiso para gestionar TryItOn."
+
+#: src/Admin/AdminUi.php:78
+msgid "TryItOn sent an unexpected address, so we stopped the redirect. Please try again."
+msgstr "TryItOn ha enviado una dirección inesperada, así que hemos detenido la redirección. Inténtelo de nuevo."
+
+#: src/Admin/AnalyticsView.php:29
+msgid "By category"
+msgstr "Por categoría"
+
+#: src/Admin/AnalyticsView.php:30
+msgid "Most tried-on products"
+msgstr "Productos más probados"
+
+#: src/Admin/AnalyticsView.php:43
+msgid "Try-ons"
+msgstr "Pruebas"
+
+#: src/Admin/AnalyticsView.php:44
+msgid "Success rate"
+msgstr "Tasa de éxito"
+
+#: src/Admin/AnalyticsView.php:47
+msgid "Added to cart after a try-on"
+msgstr "Añadidos al carrito tras una prueba"
+
+#: src/Admin/AnalyticsView.php:48
+msgid "Attributed revenue"
+msgstr "Ingresos atribuidos"
+
+#: src/Admin/AnalyticsView.php:64
+msgid "Try-ons over time"
+msgstr "Evolución de pruebas"
+
+#: src/Admin/AnalyticsView.php:72
+msgid "Try-ons per day"
+msgstr "Pruebas por día"
+
+#. translators: 1: date, 2: number of try-ons.
+#: src/Admin/AnalyticsView.php:80
+#, php-format
+msgid "%1$s: %2$d"
+msgstr "%1$s: %2$d"
+
+#: src/Admin/AnalyticsView.php:94
+msgid "Funnel"
+msgstr "Embudo"
+
+#: src/Admin/AnalyticsView.php:102
+msgid "Shoppers"
+msgstr "Clientes"
+
+#: src/Admin/AnalyticsView.php:105
+msgid "Saw the button"
+msgstr "Vieron el botón"
+
+#: src/Admin/AnalyticsView.php:106
+msgid "Opened it"
+msgstr "Lo abrieron"
+
+#: src/Admin/AnalyticsView.php:107
+msgid "Tried something on"
+msgstr "Probaron algo"
+
+#: src/Admin/AnalyticsView.php:112
+msgid "Items tried on"
+msgstr "Artículos probados"
+
+#: src/Admin/AnalyticsView.php:115
+msgid "Tried on"
+msgstr "Probados"
+
+#: src/Admin/AnalyticsView.php:116
+msgid "Then added to cart"
+msgstr "Luego, añadidos al carrito"
+
+#: src/Admin/AnalyticsView.php:117
+msgid "Then bought"
+msgstr "Luego, comprados"
+
+#. translators: %s: revenue amount with currency.
+#: src/Admin/AnalyticsView.php:123
+#, php-format
+msgid "Revenue from shoppers who tried on first: %s"
+msgstr "Ingresos de clientes que probaron antes: %s"
+
+#: src/Admin/AnalyticsView.php:146
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: src/Admin/AnalyticsView.php:179
+msgid "No data for this period yet."
+msgstr "Aún no hay datos de este periodo."
+
+#: src/Admin/BillingController.php:71
+msgid "We could not start checkout. Please try again in a minute."
+msgstr "No hemos podido iniciar el pago. Inténtelo de nuevo en un minuto."
+
+#: src/Admin/BillingController.php:90
+msgid "There is nothing to manage yet. The billing portal opens after your first payment."
+msgstr "Todavía no hay nada que gestionar. El portal de facturación se abre tras su primer pago."
+
+#: src/Admin/BillingController.php:91
+msgid "We could not open the billing portal. Please try again in a minute."
+msgstr "No hemos podido abrir el portal de facturación. Inténtelo de nuevo en un minuto."
+
+#: src/Admin/BillingPage.php:56
+#: src/Admin/Menu.php:81
+msgid "Plans & billing"
+msgstr "Planes y facturación"
+
+#: src/Admin/BillingPage.php:56
+msgid "Pick the plan that fits your store. Change or cancel it anytime."
+msgstr "Elija el plan que mejor encaje con su tienda. Puede cambiarlo o cancelarlo cuando quiera."
+
+#: src/Admin/BillingPage.php:66
+msgid "We could not load the plans. Please refresh in a minute."
+msgstr "No hemos podido cargar los planes. Actualice la página en un minuto."
+
+#: src/Admin/BillingPage.php:96
+msgid "Billing interval"
+msgstr "Periodo de facturación"
+
+#: src/Admin/BillingPage.php:98
+msgid "Monthly"
+msgstr "Mensual"
+
+#: src/Admin/BillingPage.php:99
+msgid "Yearly"
+msgstr "Anual"
+
+#. translators: 1: number of days, 2: number of try-ons.
+#: src/Admin/BillingPage.php:113
+#, php-format
+msgid "Your first plan starts with a %1$d-day free trial that includes %2$d try-ons."
+msgstr "Su primer plan empieza con %1$d días gratis e incluye %2$d pruebas virtuales."
+
+#: src/Admin/BillingPage.php:152
+msgid "Free"
+msgstr "Gratis"
+
+#: src/Admin/BillingPage.php:153
+msgid "Try it on your own products."
+msgstr "Pruébelo con sus propios productos."
+
+#: src/Admin/BillingPage.php:154
+#: src/Admin/BillingPage.php:236
+msgid "month"
+msgstr "mes"
+
+#. translators: %s: number of try-ons.
+#: src/Admin/BillingPage.php:156
+#: src/Admin/BillingPage.php:242
+#, php-format
+msgid "%s try-ons a month"
+msgstr "%s pruebas al mes"
+
+#: src/Admin/BillingPage.php:158
+#: src/Admin/PlanText.php:51
+msgid "Top up with credit packs anytime"
+msgstr "Amplíe con paquetes de créditos cuando quiera"
+
+#: src/Admin/BillingPage.php:159
+#: src/Admin/PlanText.php:53
+msgid "Try-on analytics and conversions"
+msgstr "Estadísticas y conversiones de las pruebas"
+
+#: src/Admin/BillingPage.php:160
+msgid "No card needed"
+msgstr "Sin tarjeta"
+
+#: src/Admin/BillingPage.php:163
+#: src/Admin/BillingPage.php:262
+msgid "Current plan"
+msgstr "Plan actual"
+
+#: src/Admin/BillingPage.php:165
+msgid "Your store moves to Free if you cancel your plan."
+msgstr "Si cancela su plan, su tienda pasa al plan gratuito."
+
+#: src/Admin/BillingPage.php:178
+msgid "A try-on is one photo result."
+msgstr "Una prueba equivale a un resultado de foto."
+
+#: src/Admin/BillingPage.php:180
+msgid "Live try-on uses the same allowance, by the second."
+msgstr "La prueba en directo consume la misma asignación, contabilizada por segundos."
+
+#: src/Admin/BillingPage.php:184
+msgid "Extra try-ons are only billed if you turn them on in Settings."
+msgstr "Las pruebas extra solo se cobran si las activa en Ajustes."
+
+#. translators: %d: number of months.
+#: src/Admin/BillingPage.php:203
+#, php-format
+msgid "%d month free"
+msgid_plural "%d months free"
+msgstr[0] "%d mes gratis"
+msgstr[1] "%d meses gratis"
+
+#. translators: %d: percentage saved.
+#: src/Admin/BillingPage.php:206
+#, php-format
+msgid "Save %d%%"
+msgstr "Ahorre %d %%"
+
+#: src/Admin/BillingPage.php:226
+msgid "Most popular"
+msgstr "Más popular"
+
+#: src/Admin/BillingPage.php:239
+msgid "Billed yearly"
+msgstr "Facturación anual"
+
+#. translators: 1: "350 try-ons a month", 2: price of one extra try-on, with currency.
+#: src/Admin/BillingPage.php:245
+#, php-format
+msgid "%1$s · %2$s per extra"
+msgstr "%1$s · %2$s por prueba extra"
+
+#. translators: %s: number of minutes.
+#: src/Admin/BillingPage.php:257
+#, php-format
+msgid "Or up to %s min of live try-on"
+msgstr "O hasta %s min de prueba en directo"
+
+#: src/Admin/BillingPage.php:264
+msgid "Monthly billing only."
+msgstr "Solo facturación mensual."
+
+#: src/Admin/BillingPage.php:272
+msgid "Choose plan"
+msgstr "Elegir plan"
+
+#: src/Admin/BillingPage.php:290
+msgid "Extra credits"
+msgstr "Créditos extra"
+
+#: src/Admin/BillingPage.php:291
+msgid "One-time top-ups for busy months."
+msgstr "Recargas puntuales para los meses de más actividad."
+
+#. translators: %d: number of try-ons.
+#: src/Admin/BillingPage.php:300
+#, php-format
+msgid "%d try-ons"
+msgstr "%d pruebas"
+
+#: src/Admin/BillingPage.php:302
+msgid "Buy"
+msgstr "Comprar"
+
+#: src/Admin/BillingPage.php:314
+msgid "Invoices and payment method"
+msgstr "Facturas y método de pago"
+
+#: src/Admin/BillingPage.php:318
+msgid "Manage billing"
+msgstr "Gestionar facturación"
+
+#: src/Admin/BillingPage.php:332
+msgid "Thank you! Your payment went through. Credits can take a few seconds to appear."
+msgstr "¡Gracias! Su pago se ha completado. Los créditos pueden tardar unos segundos en aparecer."
+
+#: src/Admin/BillingPage.php:334
+msgid "Checkout was cancelled. Nothing was charged."
+msgstr "Se ha cancelado el pago. No se ha cobrado nada."
+
+#: src/Admin/ButtonPage.php:42
+#: src/Admin/Menu.php:80
+#: src/Admin/OnboardingPage.php:214
+msgid "Button"
+msgstr "Botón"
+
+#: src/Admin/ButtonPage.php:42
+msgid "Style the try-on button to match your store. The preview updates as you go."
+msgstr "Dé al botón de prueba el estilo de su tienda. La vista previa se actualiza sobre la marcha."
+
+#: src/Admin/ButtonPage.php:46
+#: src/Admin/ProductsPage.php:48
+#: src/Admin/SettingsPage.php:105
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+#: src/Admin/ButtonPage.php:50
+msgid "Where the button appears is set under"
+msgstr "Dónde aparece el botón se define en"
+
+#: src/Admin/ButtonPage.php:52
+#: src/Admin/Menu.php:82
+#: src/Admin/SettingsPage.php:66
+msgid "Settings"
+msgstr "Ajustes"
+
+#: src/Admin/Components.php:226
+msgid "You have unsaved changes."
+msgstr "Tiene cambios sin guardar."
+
+#: src/Admin/Components.php:228
+#: src/Storefront/Assets.php:72
+msgid "Discard"
+msgstr "Descartar"
+
+#: src/Admin/ConnectController.php:123
+msgid "Your store is disconnected. The try-on button is no longer shown."
+msgstr "Su tienda está desconectada. El botón de prueba ya no se muestra."
+
+#: src/Admin/ConnectController.php:124
+msgid "Your store is disconnected here, but we could not reach TryItOn to confirm. The button is hidden either way."
+msgstr "Su tienda está desconectada aquí, pero no hemos podido contactar con TryItOn para confirmarlo. El botón queda oculto en cualquier caso."
+
+#: src/Admin/ConnectController.php:138
+msgid "Connect your TryItOn account"
+msgstr "Conecte su cuenta de TryItOn"
+
+#: src/Admin/ConnectController.php:139
+msgid "Log in or sign up on TryItOn and approve this store. It takes a minute. Your plan, credits and analytics live in that account."
+msgstr "Inicie sesión o regístrese en TryItOn y apruebe esta tienda. Solo lleva un minuto. Su plan, sus créditos y sus estadísticas se gestionan en esa cuenta."
+
+#: src/Admin/ConnectController.php:144
+msgid "Connect to TryItOn"
+msgstr "Conectar con TryItOn"
+
+#: src/Admin/ConnectController.php:147
+msgid "Advanced: connect with a key"
+msgstr "Avanzado: conectar con una clave"
+
+#: src/Admin/ConnectController.php:148
+msgid "If the redirect does not work on your host, create a connection key on TryItOn and paste it here. Keys work once and expire after an hour."
+msgstr "Si la redirección no funciona en su servidor, cree una clave de conexión en TryItOn y péguela aquí. Cada clave solo se puede usar una vez y caduca al cabo de una hora."
+
+#: src/Admin/ConnectController.php:151
+msgid "Get a connection key"
+msgstr "Obtener una clave de conexión"
+
+#: src/Admin/ConnectController.php:158
+msgid "Connection key"
+msgstr "Clave de conexión"
+
+#: src/Admin/ConnectController.php:160
+msgid "Connect with key"
+msgstr "Conectar con la clave"
+
+#: src/Admin/ConnectController.php:190
+msgid "You cancelled the connection. Nothing was changed."
+msgstr "Ha cancelado la conexión. No se ha cambiado nada."
+
+#: src/Admin/ConnectController.php:192
+msgid "That connection link expired or was opened in another session. Please try again."
+msgstr "Ese enlace de conexión ha caducado o se abrió en otra sesión. Inténtelo de nuevo."
+
+#: src/Admin/ConnectController.php:194
+msgid "That does not look like a connection key. Copy it again from the TryItOn connect page."
+msgstr "Eso no parece una clave de conexión. Vuelva a copiarla desde la página de conexión de TryItOn."
+
+#: src/Admin/ConnectController.php:196
+msgid "TryItOn did not accept that code. It may have expired or been used already. Please try again."
+msgstr "TryItOn no ha aceptado ese código. Puede que haya caducado o que ya se haya usado. Inténtelo de nuevo."
+
+#: src/Admin/ConnectController.php:198
+msgid "We could not reach TryItOn. Check that your server can make outgoing requests, then try again."
+msgstr "No hemos podido contactar con TryItOn. Compruebe que su servidor puede hacer solicitudes salientes y vuelva a intentarlo."
+
+#: src/Admin/ConnectController.php:200
+msgid "Something went wrong on our side. Please try again in a minute."
+msgstr "Algo ha fallado por nuestra parte. Inténtelo de nuevo en un minuto."
+
+#: src/Admin/ConnectController.php:212
+msgid "Connected to TryItOn."
+msgstr "Conectado con TryItOn."
+
+#. translators: %s: TryItOn account email.
+#: src/Admin/ConnectController.php:215
+#, php-format
+msgid "Connected to TryItOn as %s."
+msgstr "Conectado con TryItOn como %s."
+
+#: src/Admin/DashboardPage.php:53
+#: src/Admin/Menu.php:78
+#: src/Admin/Menu.php:190
+msgid "Dashboard"
+msgstr "Panel"
+
+#: src/Admin/DashboardPage.php:55
+msgid "Let shoppers see your products on themselves before they buy. Connect your account to switch on the try-on button."
+msgstr "Deje que sus clientes vean sus productos puestos antes de comprar. Conecte su cuenta para activar el botón de prueba."
+
+#: src/Admin/DashboardPage.php:70
+msgid "We could not load your analytics. Please refresh in a minute."
+msgstr "No hemos podido cargar sus estadísticas. Actualice la página en un minuto."
+
+#: src/Admin/DashboardPage.php:86
+msgid "Last 7 days"
+msgstr "Últimos 7 días"
+
+#: src/Admin/DashboardPage.php:87
+msgid "Last 30 days"
+msgstr "Últimos 30 días"
+
+#: src/Admin/DashboardPage.php:88
+msgid "Last 90 days"
+msgstr "Últimos 90 días"
+
+#: src/Admin/DashboardPage.php:90
+msgid "Date range"
+msgstr "Intervalo de fechas"
+
+#. translators: %s: plan name.
+#: src/Admin/DashboardPage.php:114
+#, php-format
+msgid "Plan: %s"
+msgstr "Plan: %s"
+
+#. translators: %s: number of try-ons.
+#: src/Admin/DashboardPage.php:118
+#, php-format
+msgid "Plan: Free, %s try-ons a month"
+msgstr "Plan: Gratis, %s pruebas al mes"
+
+#: src/Admin/DashboardPage.php:120
+msgid "Plan: free credits"
+msgstr "Plan: créditos gratuitos"
+
+#: src/Admin/DashboardPage.php:129
+msgid "Plan and credits"
+msgstr "Plan y créditos"
+
+#: src/Admin/DashboardPage.php:133
+msgid "We could not load your plan right now."
+msgstr "No hemos podido cargar su plan en este momento."
+
+#: src/Admin/DashboardPage.php:140
+msgid "try-ons left"
+msgstr "pruebas restantes"
+
+#. translators: %s: date.
+#: src/Admin/DashboardPage.php:146
+#, php-format
+msgid "Credits refill on %s"
+msgstr "Los créditos se renuevan el %s"
+
+#. translators: %s: date.
+#: src/Admin/DashboardPage.php:151
+#, php-format
+msgid "Free trial until %s"
+msgstr "Prueba gratis hasta el %s"
+
+#. translators: %s: date.
+#: src/Admin/DashboardPage.php:155
+#, php-format
+msgid "Ends on %s"
+msgstr "Finaliza el %s"
+
+#: src/Admin/DashboardPage.php:158
+msgid "Buy credits"
+msgstr "Comprar créditos"
+
+#: src/Admin/DashboardPage.php:159
+msgid "Change plan"
+msgstr "Cambiar de plan"
+
+#. translators: %s: account email.
+#: src/Admin/DashboardPage.php:164
+#: src/Admin/SettingsPage.php:292
+#, php-format
+msgid "Connected as %s"
+msgstr "Conectado como %s"
+
+#: src/Admin/Fields.php:30
+msgid "Inline button"
+msgstr "Botón en línea"
+
+#: src/Admin/Fields.php:31
+msgid "Floating on product image"
+msgstr "Flotante sobre la imagen del producto"
+
+#: src/Admin/Fields.php:34
+msgid "Camera"
+msgstr "Cámara"
+
+#: src/Admin/Fields.php:35
+msgid "Sparkles"
+msgstr "Destellos"
+
+#: src/Admin/Fields.php:36
+msgid "Shirt"
+msgstr "Camisa"
+
+#: src/Admin/Fields.php:37
+msgid "Top / T-shirt"
+msgstr "Camiseta / Top"
+
+#: src/Admin/Fields.php:38
+msgid "Bottoms / Pants"
+msgstr "Parte de abajo / Pantalón"
+
+#: src/Admin/Fields.php:39
+msgid "Full body"
+msgstr "Cuerpo entero"
+
+#: src/Admin/Fields.php:40
+#: src/Generated/Categories.php:38
+msgid "Eyewear"
+msgstr "Gafas"
+
+#: src/Admin/Fields.php:41
+#: src/Generated/Categories.php:43
+msgid "Footwear"
+msgstr "Calzado"
+
+#: src/Admin/Fields.php:42
+#: src/Generated/Categories.php:48
+msgid "Headwear"
+msgstr "Gorros y sombreros"
+
+#: src/Admin/Fields.php:43
+#: src/Generated/Categories.php:53
+msgid "Jewelry"
+msgstr "Joyas"
+
+#: src/Admin/Fields.php:44
+#: src/Generated/Categories.php:58
+msgid "Accessories"
+msgstr "Accesorios"
+
+#: src/Admin/Fields.php:45
+#: src/Admin/Fields.php:57
+msgid "None"
+msgstr "Ninguno"
+
+#: src/Admin/Fields.php:48
+msgid "Solid"
+msgstr "Sólido"
+
+#: src/Admin/Fields.php:49
+msgid "Outline"
+msgstr "Contorno"
+
+#: src/Admin/Fields.php:52
+#: src/Admin/Fields.php:58
+msgid "Small"
+msgstr "Pequeño"
+
+#: src/Admin/Fields.php:53
+#: src/Admin/Fields.php:59
+msgid "Medium"
+msgstr "Mediano"
+
+#: src/Admin/Fields.php:54
+#: src/Admin/Fields.php:60
+msgid "Large"
+msgstr "Grande"
+
+#: src/Admin/Fields.php:61
+msgid "Fully rounded"
+msgstr "Totalmente redondeado"
+
+#: src/Admin/Fields.php:64
+msgid "Regular (400)"
+msgstr "Normal (400)"
+
+#: src/Admin/Fields.php:65
+msgid "Medium (500)"
+msgstr "Medio (500)"
+
+#: src/Admin/Fields.php:66
+msgid "Semi bold (600)"
+msgstr "Seminegrita (600)"
+
+#: src/Admin/Fields.php:67
+msgid "Bold (700)"
+msgstr "Negrita (700)"
+
+#: src/Admin/Fields.php:70
+msgid "Full width"
+msgstr "Ancho completo"
+
+#: src/Admin/Fields.php:71
+msgid "Inline"
+msgstr "En línea"
+
+#: src/Admin/Fields.php:74
+msgid "Left"
+msgstr "Izquierda"
+
+#: src/Admin/Fields.php:75
+msgid "Center"
+msgstr "Centro"
+
+#: src/Admin/Fields.php:76
+msgid "Right"
+msgstr "Derecha"
+
+#: src/Admin/Fields.php:79
+msgid "Top left"
+msgstr "Arriba a la izquierda"
+
+#: src/Admin/Fields.php:80
+msgid "Top right"
+msgstr "Arriba a la derecha"
+
+#: src/Admin/Fields.php:81
+msgid "Bottom left"
+msgstr "Abajo a la izquierda"
+
+#: src/Admin/Fields.php:82
+msgid "Bottom right"
+msgstr "Abajo a la derecha"
+
+#: src/Admin/Fields.php:98
+#: src/Privacy/PrivacyHooks.php:219
+#: src/Privacy/PrivacyHooks.php:242
+msgid "Type"
+msgstr "Tipo"
+
+#: src/Admin/Fields.php:99
+msgid "Display style"
+msgstr "Estilo de visualización"
+
+#: src/Admin/Fields.php:100
+msgid "Button text"
+msgstr "Texto del botón"
+
+#: src/Admin/Fields.php:100
+msgid "Leave empty on a floating button to show the icon alone."
+msgstr "Déjelo en blanco en un botón flotante para mostrar solo el icono."
+
+#: src/Admin/Fields.php:101
+msgid "Icon"
+msgstr "Icono"
+
+#: src/Admin/Fields.php:104
+msgid "Colors"
+msgstr "Colores"
+
+#: src/Admin/Fields.php:105
+msgid "Fill"
+msgstr "Relleno"
+
+#: src/Admin/Fields.php:106
+msgid "Button color"
+msgstr "Color del botón"
+
+#: src/Admin/Fields.php:107
+msgid "Text color"
+msgstr "Color del texto"
+
+#: src/Admin/Fields.php:110
+msgid "Shape"
+msgstr "Forma"
+
+#: src/Admin/Fields.php:111
+msgid "Size"
+msgstr "Tamaño"
+
+#: src/Admin/Fields.php:112
+msgid "Corners"
+msgstr "Esquinas"
+
+#: src/Admin/Fields.php:113
+msgid "Font weight"
+msgstr "Grosor de la fuente"
+
+#: src/Admin/Fields.php:116
+msgid "Layout"
+msgstr "Disposición"
+
+#: src/Admin/Fields.php:117
+msgid "Width"
+msgstr "Ancho"
+
+#: src/Admin/Fields.php:118
+msgid "Alignment"
+msgstr "Alineación"
+
+#: src/Admin/Fields.php:121
+msgid "Position"
+msgstr "Posición"
+
+#: src/Admin/Fields.php:122
+msgid "Corner of the image"
+msgstr "Esquina de la imagen"
+
+#: src/Admin/Fields.php:123
+msgid "Custom image selector (advanced)"
+msgstr "Selector de imagen propio (avanzado)"
+
+#: src/Admin/Fields.php:123
+msgid "Optional. A CSS selector for your product image, for example .my-gallery img. Only set it if the button lands on the wrong image."
+msgstr "Opcional. Un selector CSS de la imagen de su producto, por ejemplo .my-gallery img. Indíquelo solo si el botón aparece en una imagen incorrecta."
+
+#: src/Admin/Fields.php:127
+msgid "Preview"
+msgstr "Vista previa"
+
+#: src/Admin/Fields.php:211
+msgid "After the add to cart button (recommended)"
+msgstr "Después del botón de añadir al carrito (recomendado)"
+
+#: src/Admin/Fields.php:212
+msgid "Before the add to cart button"
+msgstr "Antes del botón de añadir al carrito"
+
+#: src/Admin/Fields.php:213
+msgid "Below the product title"
+msgstr "Debajo del título del producto"
+
+#: src/Admin/Fields.php:214
+msgid "Below the price"
+msgstr "Debajo del precio"
+
+#: src/Admin/Fields.php:215
+msgid "Below the short description"
+msgstr "Debajo de la descripción corta"
+
+#: src/Admin/Fields.php:216
+msgid "Below the product meta (SKU, categories)"
+msgstr "Debajo de los metadatos del producto (SKU, categorías)"
+
+#: src/Admin/Fields.php:217
+msgid "Only where I add the shortcode or block"
+msgstr "Solo donde yo añada el shortcode o el bloque"
+
+#: src/Admin/Fields.php:222
+msgid "Block themes add the button after the add to cart form on their own. You can also place it anywhere with the [tryiton_button] shortcode or the \"Virtual try-on button\" block."
+msgstr "Los temas de bloques añaden el botón por sí solos después del formulario de añadir al carrito. También puede colocarlo donde quiera con el shortcode [tryiton_button] o el bloque «Botón de prueba virtual»."
+
+#: src/Admin/Fields.php:266
+#: src/Admin/Menu.php:172
+#: src/Generated/Categories.php:28
+#: src/Generated/Categories.php:34
+msgid "Auto"
+msgstr "Automático"
+
+#: src/Admin/Fields.php:293
+msgid "You have no product categories yet."
+msgstr "Todavía no tiene categorías de producto."
+
+#: src/Admin/Menu.php:79
+#: src/Admin/OnboardingPage.php:213
+#: src/Admin/ProductsPage.php:42
+msgid "Products"
+msgstr "Productos"
+
+#: src/Admin/Menu.php:83
+msgid "Set up TryItOn"
+msgstr "Configurar TryItOn"
+
+#: src/Admin/Menu.php:173
+#: src/Infra/Options.php:96
+#: src/Storefront/Assets.php:66
+#: src/Storefront/WidgetRenderer.php:206
+msgid "Try it on virtually"
+msgstr "Pruébatelo virtualmente"
+
+#: src/Admin/Menu.php:174
+msgid "Add to cart"
+msgstr "Añadir al carrito"
+
+#: src/Admin/Menu.php:175
+msgid "Choose the try-on image"
+msgstr "Elegir la imagen de la prueba"
+
+#: src/Admin/Menu.php:176
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+#: src/Admin/Menu.php:190
+msgid "Set up"
+msgstr "Configurar"
+
+#: src/Admin/NewsletterTestMessage.php:39
+msgid "We couldn't reach the email service. Check the details and try again."
+msgstr "No hemos podido conectar con el servicio de correo. Revise los datos e inténtelo de nuevo."
+
+#: src/Admin/NewsletterTestMessage.php:47
+msgid "Klaviyo didn't accept that key. Use a private API key (pk_...)."
+msgstr "Klaviyo no ha aceptado esa clave. Use una clave de API privada (pk_...)."
+
+#. translators: %s: name of the email service, such as Mailchimp.
+#: src/Admin/NewsletterTestMessage.php:50
+#, php-format
+msgid "%s didn't accept that API key."
+msgstr "%s no ha aceptado esa clave de API."
+
+#. translators: %s: name of the email service, such as Klaviyo.
+#: src/Admin/NewsletterTestMessage.php:54
+#, php-format
+msgid "That list ID isn't in this %s account."
+msgstr "Ese ID de lista no está en esta cuenta de %s."
+
+#. translators: %s: name of the email service, such as Mailchimp.
+#: src/Admin/NewsletterTestMessage.php:57
+#, php-format
+msgid "That audience ID isn't in this %s account."
+msgstr "Ese ID de audiencia no está en esta cuenta de %s."
+
+#. translators: 1: name of the email service, such as Mailchimp. 2: HTTP status code, such as 500.
+#: src/Admin/NewsletterTestMessage.php:61
+#, php-format
+msgid "%1$s returned an error (%2$s)."
+msgstr "%1$s ha devuelto un error (%2$s)."
+
+#: src/Admin/NewsletterTestMessage.php:80
+msgid "Choose an email service."
+msgstr "Elija un servicio de correo."
+
+#: src/Admin/NewsletterTestMessage.php:82
+msgid "That doesn't look like a Mailchimp API key. It ends in a data center like \"-us21\"."
+msgstr "Eso no parece una clave de API de Mailchimp. Termina con un centro de datos como «-us21»."
+
+#: src/Admin/NewsletterTestMessage.php:84
+msgid "Add your Mailchimp audience ID (letters and numbers)."
+msgstr "Añada el ID de su audiencia de Mailchimp (letras y números)."
+
+#: src/Admin/NewsletterTestMessage.php:86
+msgid "Add your Klaviyo private API key."
+msgstr "Añada su clave de API privada de Klaviyo."
+
+#: src/Admin/NewsletterTestMessage.php:88
+msgid "Add your Klaviyo list ID (letters and numbers)."
+msgstr "Añada el ID de su lista de Klaviyo (letras y números)."
+
+#: src/Admin/NewsletterTestMessage.php:90
+msgid "Add your Omnisend API key."
+msgstr "Añada su clave de API de Omnisend."
+
+#: src/Admin/Notices.php:61
+msgid "TryItOn is almost ready. Connect your account to show the try-on button."
+msgstr "TryItOn está casi listo. Conecte su cuenta para mostrar el botón de prueba."
+
+#: src/Admin/Notices.php:63
+msgid "Finish setup"
+msgstr "Finalizar"
+
+#: src/Admin/Notices.php:75
+msgid "TryItOn lost access to this store, so the try-on button is hidden. Reconnect to turn it back on."
+msgstr "TryItOn ha perdido el acceso a esta tienda, así que el botón de prueba está oculto. Vuelva a conectarla para reactivarlo."
+
+#: src/Admin/Notices.php:80
+msgid "Reconnect"
+msgstr "Volver a conectar"
+
+#: src/Admin/OnboardingPage.php:90
+msgid "Welcome to TryItOn"
+msgstr "Le damos la bienvenida a TryItOn"
+
+#: src/Admin/OnboardingPage.php:98
+msgid "Skip setup and go to the dashboard"
+msgstr "Omitir la configuración e ir al panel"
+
+#: src/Admin/OnboardingPage.php:110
+msgid "Virtual try-on for your store"
+msgstr "Probador virtual para su tienda"
+
+#: src/Admin/OnboardingPage.php:111
+msgid "Shoppers upload one photo and see your clothes, glasses, shoes and jewelry on themselves. Shoppers who try on are more likely to buy and less likely to return."
+msgstr "Los clientes suben una foto y ven puestos su ropa, sus gafas, su calzado y sus joyas. Quienes se lo prueban tienen más probabilidades de comprar y menos de devolver."
+
+#: src/Admin/OnboardingPage.php:116
+msgid "You are connected"
+msgstr "Ya está conectado"
+
+#. translators: %s: account email.
+#: src/Admin/OnboardingPage.php:119
+#, php-format
+msgid "This store uses the TryItOn account %s."
+msgstr "Esta tienda usa la cuenta de TryItOn %s."
+
+#: src/Admin/OnboardingPage.php:131
+msgid "What do you mainly sell?"
+msgstr "¿Qué vende principalmente?"
+
+#: src/Admin/OnboardingPage.php:132
+msgid "We use it as the try-on type for your products. You can change it for any product later."
+msgstr "Lo usamos como tipo de prueba de sus productos. Podrá cambiarlo en cualquier producto más adelante."
+
+#: src/Admin/OnboardingPage.php:153
+msgid "Where should the button appear?"
+msgstr "¿Dónde debe aparecer el botón?"
+
+#: src/Admin/OnboardingPage.php:165
+msgid "Style your button"
+msgstr "Dé estilo a su botón"
+
+#: src/Admin/OnboardingPage.php:177
+msgid "Choose your plan"
+msgstr "Elija su plan"
+
+#: src/Admin/OnboardingPage.php:178
+msgid "You can start on the free plan and change your plan any time under Plans & billing."
+msgstr "Puede empezar con el plan gratuito y cambiar de plan cuando quiera en Planes y facturación."
+
+#: src/Admin/OnboardingPage.php:185
+msgid "We could not load the plans right now. You can pick one later under Plans & billing."
+msgstr "No hemos podido cargar los planes en este momento. Podrá elegir uno más tarde en Planes y facturación."
+
+#: src/Admin/OnboardingPage.php:188
+msgid "Continue with my plan"
+msgstr "Continuar con mi plan"
+
+#: src/Admin/OnboardingPage.php:188
+msgid "Continue on the free plan"
+msgstr "Continuar con el plan gratuito"
+
+#: src/Admin/OnboardingPage.php:198
+msgid "You are all set!"
+msgstr "¡Todo listo!"
+
+#: src/Admin/OnboardingPage.php:199
+msgid "The try-on button now shows on your product pages. Open a product in your store to see it."
+msgstr "El botón de prueba ya se muestra en sus páginas de producto. Abra un producto de su tienda para verlo."
+
+#: src/Admin/OnboardingPage.php:200
+msgid "Go to the dashboard"
+msgstr "Ir al panel"
+
+#: src/Admin/OnboardingPage.php:211
+msgid "Connect"
+msgstr "Conectar"
+
+#: src/Admin/OnboardingPage.php:212
+msgid "What you sell"
+msgstr "Qué vende"
+
+#: src/Admin/OnboardingPage.php:215
+msgid "Plan"
+msgstr "Plan"
+
+#: src/Admin/OnboardingPage.php:216
+msgid "Done"
+msgstr "Hecho"
+
+#: src/Admin/OnboardingPage.php:240
+msgid "A mix of everything"
+msgstr "Un poco de todo"
+
+#: src/Admin/OnboardingPage.php:265
+msgid "Save and continue"
+msgstr "Guardar y continuar"
+
+#: src/Admin/OnboardingPage.php:266
+msgid "Skip this step"
+msgstr "Omitir este paso"
+
+#: src/Admin/OnboardingPage.php:277
+msgid "Continue"
+msgstr "Continuar"
+
+#: src/Admin/PlanText.php:31
+msgid "Basic try-on"
+msgstr "Prueba básica"
+
+#: src/Admin/PlanText.php:33
+#: src/Admin/StorefrontFeaturesView.php:37
+msgid "Live try-on"
+msgstr "Prueba en directo"
+
+#: src/Admin/PlanText.php:35
+msgid "Unlimited products"
+msgstr "Productos ilimitados"
+
+#: src/Admin/PlanText.php:37
+msgid "Basic analytics"
+msgstr "Estadísticas básicas"
+
+#: src/Admin/PlanText.php:39
+msgid "Conversion analytics"
+msgstr "Estadísticas de conversión"
+
+#: src/Admin/PlanText.php:41
+msgid "TryItOn branding"
+msgstr "Marca TryItOn"
+
+#: src/Admin/PlanText.php:43
+msgid "Remove TryItOn branding"
+msgstr "Eliminación de la marca TryItOn"
+
+#: src/Admin/PlanText.php:45
+msgid "Email support"
+msgstr "Soporte por correo"
+
+#: src/Admin/PlanText.php:47
+msgid "Priority support"
+msgstr "Soporte prioritario"
+
+#: src/Admin/PlanText.php:49
+msgid "Dedicated support"
+msgstr "Soporte dedicado"
+
+#. translators: %s: number of try-ons.
+#: src/Admin/PlanText.php:59
+#, php-format
+msgid "%s try-ons per month"
+msgstr "%s pruebas al mes"
+
+#. translators: %s: price of one extra try-on, with currency symbol, e.g. $0.19.
+#: src/Admin/PlanText.php:67
+#, php-format
+msgid "%s per extra try-on"
+msgstr "%s por prueba adicional"
+
+#: src/Admin/PlanText.php:84
+msgid "Try TryItOn on a handful of products."
+msgstr "Pruebe TryItOn en algunos productos."
+
+#: src/Admin/PlanText.php:86
+msgid "For small stores getting started."
+msgstr "Para tiendas pequeñas que empiezan."
+
+#: src/Admin/PlanText.php:88
+msgid "For growing stores that need more volume."
+msgstr "Para tiendas en crecimiento que necesitan más volumen."
+
+#: src/Admin/PlanText.php:90
+msgid "For high-volume stores and brands."
+msgstr "Para tiendas y marcas de gran volumen."
+
+#: src/Admin/PlanText.php:107
+msgid "Small pack"
+msgstr "Paquete pequeño"
+
+#: src/Admin/PlanText.php:109
+msgid "Medium pack"
+msgstr "Paquete mediano"
+
+#: src/Admin/PlanText.php:111
+msgid "Large pack"
+msgstr "Paquete grande"
+
+#: src/Admin/ProductDataTab.php:58
+#: src/Privacy/PrivacyHooks.php:205
+msgid "Virtual try-on"
+msgstr "Probador virtual"
+
+#: src/Admin/ProductDataTab.php:80
+msgid "Use the store rules"
+msgstr "Usar las reglas de la tienda"
+
+#: src/Admin/ProductDataTab.php:81
+msgid "Always show"
+msgstr "Mostrar siempre"
+
+#: src/Admin/ProductDataTab.php:82
+msgid "Never show"
+msgstr "No mostrar nunca"
+
+#: src/Admin/ProductDataTab.php:88
+msgid "Try-on button"
+msgstr "Botón de prueba"
+
+#: src/Admin/ProductDataTab.php:92
+msgid "Try-on category"
+msgstr "Categoría de prueba"
+
+#: src/Admin/ProductDataTab.php:93
+msgid "Store default"
+msgstr "Según la tienda"
+
+#: src/Admin/ProductDataTab.php:96
+msgid "Try-on image"
+msgstr "Imagen de prueba"
+
+#: src/Admin/ProductDataTab.php:99
+msgid "Choose image"
+msgstr "Elegir imagen"
+
+#: src/Admin/ProductDataTab.php:100
+msgid "Remove"
+msgstr "Quitar"
+
+#: src/Admin/ProductDataTab.php:101
+msgid "Optional. A clean photo of the item on a plain background gives the best results. Without one we use the product image."
+msgstr "Opcional. Una foto nítida del artículo sobre un fondo liso da los mejores resultados. Si no hay ninguna, usamos la imagen del producto."
+
+#: src/Admin/ProductListColumn.php:82
+#: src/Admin/ProductListColumn.php:87
+#: src/Privacy/PrivacyHooks.php:219
+msgid "Try-on"
+msgstr "Prueba"
+
+#: src/Admin/ProductListColumn.php:112
+msgid "Shown"
+msgstr "Visible"
+
+#: src/Admin/ProductListColumn.php:112
+msgid "Hidden"
+msgstr "Oculto"
+
+#: src/Admin/ProductListColumn.php:114
+msgid "Always"
+msgstr "Siempre"
+
+#: src/Admin/ProductListColumn.php:116
+msgid "Never"
+msgstr "Nunca"
+
+#: src/Admin/ProductListColumn.php:133
+msgid "Enable try-on"
+msgstr "Activar prueba"
+
+#: src/Admin/ProductListColumn.php:134
+msgid "Disable try-on"
+msgstr "Desactivar prueba"
+
+#. translators: %d: number of products.
+#: src/Admin/ProductListColumn.php:175
+#, php-format
+msgid "Try-on disabled on %d product."
+msgid_plural "Try-on disabled on %d products."
+msgstr[0] "Prueba desactivada en %d producto."
+msgstr[1] "Prueba desactivada en %d productos."
+
+#. translators: %d: number of products.
+#: src/Admin/ProductListColumn.php:178
+#, php-format
+msgid "Try-on enabled on %d product."
+msgid_plural "Try-on enabled on %d products."
+msgstr[0] "Prueba activada en %d producto."
+msgstr[1] "Prueba activada en %d productos."
+
+#: src/Admin/ProductsPage.php:42
+msgid "Choose which products get the try-on button. You can also switch single products on or off in the product editor."
+msgstr "Elija en qué productos aparece el botón de prueba. También puede activar o desactivar productos concretos en el editor de producto."
+
+#: src/Admin/ProductsPage.php:45
+msgid "Which products"
+msgstr "Qué productos"
+
+#: src/Admin/ProductsPage.php:45
+msgid "Virtual and download-only products never show the button."
+msgstr "Los productos virtuales y de solo descarga nunca muestran el botón."
+
+#: src/Admin/ProductsPage.php:64
+#: src/Admin/ProductsPage.php:72
+msgid "Show the button on"
+msgstr "Mostrar el botón en"
+
+#: src/Admin/ProductsPage.php:68
+msgid "All products"
+msgstr "Todos los productos"
+
+#: src/Admin/ProductsPage.php:69
+msgid "Only some categories"
+msgstr "Solo algunas categorías"
+
+#: src/Admin/ProductsPage.php:79
+msgid "Never show it in"
+msgstr "No mostrarlo nunca en"
+
+#: src/Admin/ProductsPage.php:81
+msgid "These categories never show the button, even when chosen above."
+msgstr "Estas categorías nunca muestran el botón, aunque las haya elegido arriba."
+
+#: src/Admin/ProductsPage.php:83
+msgid "Default try-on category"
+msgstr "Categoría de prueba predeterminada"
+
+#: src/Admin/ProductsPage.php:84
+msgid "Detect automatically"
+msgstr "Detectar automáticamente"
+
+#: src/Admin/ProductsPage.php:85
+msgid "Used for products without their own category. Set one per product in the \"Virtual try-on\" tab of the product editor."
+msgstr "Se usa en los productos sin categoría propia. Defina una por producto en la pestaña «Probador virtual» del editor de producto."
+
+#: src/Admin/SettingsPage.php:66
+msgid "Choose where the button shows, which extras shoppers get and how much TryItOn may use."
+msgstr "Elija dónde se muestra el botón, qué extras reciben sus clientes y cuánto puede consumir TryItOn."
+
+#: src/Admin/SettingsPage.php:76
+msgid "Placement"
+msgstr "Ubicación"
+
+#: src/Admin/SettingsPage.php:76
+msgid "Where the try-on button appears on product pages."
+msgstr "Dónde aparece el botón de prueba en las páginas de producto."
+
+#: src/Admin/SettingsPage.php:77
+msgid "Button placement"
+msgstr "Ubicación del botón"
+
+#: src/Admin/SettingsPage.php:92
+msgid "Conversion tracking"
+msgstr "Seguimiento de conversiones"
+
+#: src/Admin/SettingsPage.php:92
+msgid "See which try-ons led to a sale."
+msgstr "Vea qué pruebas han acabado en una venta."
+
+#: src/Admin/SettingsPage.php:98
+msgid "Track conversions"
+msgstr "Registrar conversiones"
+
+#: src/Admin/SettingsPage.php:99
+msgid "Off by default. When on, it sets a first-party cookie (tryiton_vid) and sends try-on and purchase events to TryItOn. With a consent plugin that supports the WP Consent API, it only runs after the shopper agrees to statistics cookies. Without one, you are responsible for asking for consent."
+msgstr "Desactivado de forma predeterminada. Si se activa, establece una cookie propia (tryiton_vid) y envía a TryItOn los eventos de prueba y de compra. Con un plugin de consentimiento compatible con la WP Consent API, solo funciona después de que el cliente acepte las cookies de estadísticas. Sin un plugin así, usted es responsable de pedir el consentimiento."
+
+#: src/Admin/SettingsPage.php:129
+msgid "Settings saved."
+msgstr "Ajustes guardados."
+
+#: src/Admin/SettingsPage.php:159
+msgid "Your store settings were saved, but we could not save the settings kept on TryItOn (daily cap, branding, live try-on, newsletter and extra try-ons). Please try again."
+msgstr "Se han guardado los ajustes de su tienda, pero no hemos podido guardar los que se conservan en TryItOn (límite diario, marca, prueba en directo, boletín y pruebas extra). Inténtelo de nuevo."
+
+#: src/Admin/SettingsPage.php:173
+msgid "We could not test the email service right now. Please try again."
+msgstr "No hemos podido probar el servicio de correo en este momento. Inténtelo de nuevo."
+
+#: src/Admin/SettingsPage.php:177
+msgid "The email service is connected. New subscribers will go to your list."
+msgstr "El servicio de correo está conectado. Los nuevos suscriptores irán a su lista."
+
+#. translators: %s: what went wrong, as reported by the email service check.
+#: src/Admin/SettingsPage.php:181
+#, php-format
+msgid "The email service test failed. %s"
+msgstr "Ha fallado la prueba del servicio de correo. %s"
+
+#: src/Admin/SettingsPage.php:218
+msgid "We could not load the settings kept on TryItOn (daily cap, branding, live try-on, newsletter and extra try-ons). Other settings still work."
+msgstr "No hemos podido cargar los ajustes que se conservan en TryItOn (límite diario, marca, prueba en directo, boletín y pruebas extra). El resto de ajustes siguen funcionando."
+
+#: src/Admin/SettingsPage.php:233
+#: src/Admin/SettingsPage.php:244
+msgid "Daily limit"
+msgstr "Límite diario"
+
+#: src/Admin/SettingsPage.php:233
+msgid "Keep a busy day from using up your credits."
+msgstr "Evite que un día de mucha actividad agote sus créditos."
+
+#: src/Admin/SettingsPage.php:239
+msgid "Limit try-ons per day"
+msgstr "Limitar las pruebas por día"
+
+#: src/Admin/SettingsPage.php:240
+msgid "Once the store reaches the limit, try-ons pause until the next day (UTC)."
+msgstr "Cuando la tienda alcanza el límite, las pruebas se pausan hasta el día siguiente (UTC)."
+
+#: src/Admin/SettingsPage.php:245
+msgid "try-ons per day, for the whole store"
+msgstr "pruebas por día, para toda la tienda"
+
+#: src/Admin/SettingsPage.php:261
+msgid "Branding"
+msgstr "Marca"
+
+#: src/Admin/SettingsPage.php:261
+msgid "Make the try-on window look like part of your store."
+msgstr "Haga que la ventana de prueba parezca parte de su tienda."
+
+#: src/Admin/SettingsPage.php:268
+msgid "Hide \"Powered by TryItOn\""
+msgstr "Ocultar «Powered by TryItOn»"
+
+#: src/Admin/SettingsPage.php:269
+msgid "Available on higher plans."
+msgstr "Disponible en planes superiores."
+
+#: src/Admin/SettingsPage.php:271
+#: src/Admin/StorefrontFeaturesView.php:49
+#: src/Admin/StorefrontFeaturesView.php:205
+msgid "See plans"
+msgstr "Ver planes"
+
+#: src/Admin/SettingsPage.php:288
+msgid "Connection"
+msgstr "Conexión"
+
+#: src/Admin/SettingsPage.php:288
+msgid "The TryItOn account this store uses."
+msgstr "La cuenta de TryItOn que usa esta tienda."
+
+#: src/Admin/SettingsPage.php:294
+msgid "Disconnecting hides the button right away. Your plan, credits and analytics stay in your TryItOn account."
+msgstr "Al desconectar, el botón se oculta de inmediato. Su plan, sus créditos y sus estadísticas siguen en su cuenta de TryItOn."
+
+#: src/Admin/SettingsPage.php:295
+msgid "Disconnect this store from TryItOn?"
+msgstr "¿Desconectar esta tienda de TryItOn?"
+
+#: src/Admin/SettingsPage.php:298
+msgid "Disconnect"
+msgstr "Desconectar"
+
+#: src/Admin/StorefrontFeaturesView.php:37
+msgid "Shoppers try the product on live with their camera and see it on themselves as they move."
+msgstr "Los clientes se prueban el producto en directo con la cámara y se ven con él puesto mientras se mueven."
+
+#: src/Admin/StorefrontFeaturesView.php:44
+msgid "Offer live try-on"
+msgstr "Ofrecer prueba en directo"
+
+#. translators: %d: seconds of live video per try-on credit.
+#: src/Admin/StorefrontFeaturesView.php:46
+#, php-format
+msgid "Live video uses 1 try-on credit every %d seconds."
+msgstr "El vídeo en directo usa 1 crédito de prueba cada %d segundos."
+
+#: src/Admin/StorefrontFeaturesView.php:47
+msgid "Available on paid plans."
+msgstr "Disponible en planes de pago."
+
+#: src/Admin/StorefrontFeaturesView.php:61
+msgid "Session length"
+msgstr "Duración de la sesión"
+
+#: src/Admin/StorefrontFeaturesView.php:64
+msgid "seconds at most"
+msgstr "segundos como máximo"
+
+#: src/Admin/StorefrontFeaturesView.php:69
+msgid "Per shopper"
+msgstr "Por cliente"
+
+#: src/Admin/StorefrontFeaturesView.php:72
+#: src/Admin/StorefrontFeaturesView.php:80
+msgid "sessions a day"
+msgstr "sesiones al día"
+
+#: src/Admin/StorefrontFeaturesView.php:77
+msgid "Whole store"
+msgstr "Toda la tienda"
+
+#: src/Admin/StorefrontFeaturesView.php:100
+msgid "Newsletter"
+msgstr "Boletín"
+
+#: src/Admin/StorefrontFeaturesView.php:100
+msgid "Grow your list from the try-on. Shoppers tick a consent box first, and their email goes straight to your email service. TryItOn does not keep it."
+msgstr "Haga crecer su lista desde la prueba. Los clientes marcan primero una casilla de consentimiento y su correo va directo a su servicio de correo. TryItOn no lo conserva."
+
+#: src/Admin/StorefrontFeaturesView.php:106
+msgid "Ask shoppers to subscribe"
+msgstr "Pedir a los clientes que se suscriban"
+
+#. translators: %s: number of shoppers.
+#: src/Admin/StorefrontFeaturesView.php:108
+#, php-format
+msgid "%s shopper subscribed through the try-on so far."
+msgid_plural "%s shoppers subscribed through the try-on so far."
+msgstr[0] "%s cliente se ha suscrito a través de la prueba hasta ahora."
+msgstr[1] "%s clientes se han suscrito a través de la prueba hasta ahora."
+
+#: src/Admin/StorefrontFeaturesView.php:108
+msgid "Asked in the try-on window after a few free try-ons."
+msgstr "Se pregunta en la ventana de prueba tras unas cuantas pruebas gratuitas."
+
+#. translators: %s: what is missing in the email service settings.
+#: src/Admin/StorefrontFeaturesView.php:115
+#, php-format
+msgid "Not active yet. %s"
+msgstr "Aún no está activo. %s"
+
+#: src/Admin/StorefrontFeaturesView.php:120
+msgid "Ask after"
+msgstr "Preguntar después de"
+
+#: src/Admin/StorefrontFeaturesView.php:123
+msgid "free try-ons (0 asks before the first one)"
+msgstr "pruebas gratuitas (con 0 se pregunta antes de la primera)"
+
+#: src/Admin/StorefrontFeaturesView.php:126
+#: src/Admin/StorefrontFeaturesView.php:134
+msgid "When they say no"
+msgstr "Si dicen que no"
+
+#: src/Admin/StorefrontFeaturesView.php:130
+msgid "They can skip"
+msgstr "Pueden omitirlo"
+
+#: src/Admin/StorefrontFeaturesView.php:131
+msgid "Subscribing is required"
+msgstr "La suscripción es obligatoria"
+
+#: src/Admin/StorefrontFeaturesView.php:136
+msgid "\"Required\" stops the try-on until the shopper subscribes."
+msgstr "«Obligatoria» detiene la prueba hasta que el cliente se suscribe."
+
+#: src/Admin/StorefrontFeaturesView.php:138
+msgid "Email service"
+msgstr "Servicio de correo"
+
+#: src/Admin/StorefrontFeaturesView.php:140
+msgid "Choose a service"
+msgstr "Elija un servicio"
+
+#: src/Admin/StorefrontFeaturesView.php:160
+msgid "Saved. Type to replace it."
+msgstr "Guardado. Escriba para sustituirlo."
+
+#: src/Admin/StorefrontFeaturesView.php:168
+msgid "Save and test the connection"
+msgstr "Guardar y probar la conexión"
+
+#: src/Admin/StorefrontFeaturesView.php:170
+msgid "Remove the saved keys"
+msgstr "Quitar las claves guardadas"
+
+#: src/Admin/StorefrontFeaturesView.php:188
+msgid "Each extra try-on is added to your next plan invoice, up to the monthly limit you set."
+msgstr "Cada prueba extra se añade a la factura de su próximo plan, hasta el límite mensual que establezca."
+
+#. translators: %s: price of one extra try-on, with currency.
+#: src/Admin/StorefrontFeaturesView.php:191
+#, php-format
+msgid "Each extra try-on costs %s and is added to your next plan invoice."
+msgstr "Cada prueba extra cuesta %s y se añade a la factura de su próximo plan."
+
+#: src/Admin/StorefrontFeaturesView.php:194
+msgid "Extra try-ons"
+msgstr "Pruebas extra"
+
+#: src/Admin/StorefrontFeaturesView.php:194
+msgid "Keep the try-on working when your credits run out, instead of hiding it."
+msgstr "Mantenga la prueba en funcionamiento cuando se agoten sus créditos, en lugar de ocultarla."
+
+#: src/Admin/StorefrontFeaturesView.php:201
+msgid "Keep try-ons running when credits run out"
+msgstr "Mantener las pruebas activas cuando se agoten los créditos"
+
+#: src/Admin/StorefrontFeaturesView.php:203
+msgid "Available on paid plans with extra try-ons, once any free trial has ended."
+msgstr "Disponible en planes de pago con pruebas extra, una vez terminado el periodo de prueba gratuito."
+
+#. translators: %s: amount with currency.
+#: src/Admin/StorefrontFeaturesView.php:218
+#, php-format
+msgid "%s used this month"
+msgstr "%s usados este mes"
+
+#. translators: 1: amount used, like "1.20 USD used this month", 2: date.
+#: src/Admin/StorefrontFeaturesView.php:221
+#, php-format
+msgid "%1$s. Starts over on %2$s."
+msgstr "%1$s. Se reinicia el %2$s."
+
+#: src/Admin/StorefrontFeaturesView.php:225
+msgid "Monthly limit"
+msgstr "Límite mensual"
+
+#. translators: %s: currency code, like USD.
+#: src/Admin/StorefrontFeaturesView.php:232
+#, php-format
+msgid "%s a month at most"
+msgstr "%s al mes como máximo"
+
+#: src/Admin/StorefrontFeaturesView.php:234
+msgid "At the limit, try-ons pause until the next month or until you raise it."
+msgstr "Al llegar al límite, las pruebas se pausan hasta el mes siguiente o hasta que lo suba."
+
+#: src/Admin/StorefrontFeaturesView.php:265
+msgid "Mailchimp API key"
+msgstr "Clave de API de Mailchimp"
+
+#: src/Admin/StorefrontFeaturesView.php:266
+msgid "Mailchimp audience ID"
+msgstr "ID de audiencia de Mailchimp"
+
+#: src/Admin/StorefrontFeaturesView.php:269
+msgid "Klaviyo private API key"
+msgstr "Clave de API privada de Klaviyo"
+
+#: src/Admin/StorefrontFeaturesView.php:270
+msgid "Klaviyo list ID"
+msgstr "ID de lista de Klaviyo"
+
+#: src/Admin/StorefrontFeaturesView.php:273
+msgid "Omnisend API key"
+msgstr "Clave de API de Omnisend"
+
+#: src/Generated/Categories.php:33
+msgid "Clothing"
+msgstr "Ropa"
+
+#: src/Generated/Categories.php:34
+msgid "Tops"
+msgstr "Partes de arriba"
+
+#: src/Generated/Categories.php:34
+msgid "Bottoms"
+msgstr "Partes de abajo"
+
+#: src/Generated/Categories.php:34
+msgid "Dresses"
+msgstr "Vestidos"
+
+#: src/Generated/Categories.php:54
+msgid "Rings"
+msgstr "Anillos"
+
+#: src/Generated/Categories.php:54
+msgid "Earrings"
+msgstr "Pendientes"
+
+#: src/Generated/Categories.php:54
+msgid "Necklaces"
+msgstr "Collares"
+
+#: src/Generated/Categories.php:54
+msgid "Bracelets"
+msgstr "Pulseras"
+
+#: src/Generated/Categories.php:54
+msgid "Anklets"
+msgstr "Tobilleras"
+
+#: src/Generated/Categories.php:59
+msgid "Watches"
+msgstr "Relojes"
+
+#: src/Generated/Categories.php:59
+msgid "Belts"
+msgstr "Cinturones"
+
+#: src/Generated/Categories.php:59
+msgid "Scarves"
+msgstr "Bufandas"
+
+#: src/Generated/Categories.php:59
+msgid "Bags"
+msgstr "Bolsos"
+
+#: src/Generated/Categories.php:59
+msgid "Gloves"
+msgstr "Guantes"
+
+#: src/Generated/Categories.php:59
+msgid "Ties"
+msgstr "Corbatas"
+
+#: src/Plugin.php:140
+msgid "TryItOn needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "TryItOn necesita WooCommerce. Instale y active primero WooCommerce."
+
+#: src/Privacy/PrivacyHooks.php:61
+#: src/Privacy/PrivacyHooks.php:75
+msgid "TryItOn virtual try-on"
+msgstr "Probador virtual TryItOn"
+
+#: src/Privacy/PrivacyHooks.php:92
+msgid "Visitor id"
+msgstr "ID de visitante"
+
+#: src/Privacy/PrivacyHooks.php:97
+msgid "Note"
+msgstr "Nota"
+
+#: src/Privacy/PrivacyHooks.php:97
+msgid "TryItOn could not be reached, so try-on history is missing from this export. Please run it again later."
+msgstr "No se ha podido contactar con TryItOn, así que falta el historial de pruebas en esta exportación. Vuelva a ejecutarla más tarde."
+
+#: src/Privacy/PrivacyHooks.php:135
+msgid "TryItOn is not connected, so try-on data held by TryItOn could not be erased. Reconnect and run the eraser again."
+msgstr "TryItOn no está conectado, así que no se han podido borrar los datos de pruebas que conserva TryItOn. Vuelva a conectar y ejecute de nuevo el borrado."
+
+#: src/Privacy/PrivacyHooks.php:143
+msgid "TryItOn could not be reached, so try-on data was not erased. Please run the eraser again later."
+msgstr "No se ha podido contactar con TryItOn, así que no se han borrado los datos de pruebas. Vuelva a ejecutar el borrado más tarde."
+
+#: src/Privacy/PrivacyHooks.php:157
+msgid "Our product pages offer a virtual try-on powered by TryItOn (tryiton.now). When you use it, the photo you upload and the product image are sent to TryItOn to create the try-on picture."
+msgstr "Nuestras páginas de producto ofrecen una prueba virtual con tecnología de TryItOn (tryiton.now). Cuando la utiliza, la foto que sube y la imagen del producto se envían a TryItOn para crear la imagen de la prueba."
+
+#: src/Privacy/PrivacyHooks.php:158
+msgid "If you allow statistics cookies, we set a cookie called tryiton_vid with a random id for one year. It lets us count product page views and checkouts that show the try-on button, and measure whether a try-on led to adding the product to the cart or buying it. With a checkout start we send TryItOn only the random id and our store address, and with a product view we add the product id. With an add to cart we send the product id and name, and for purchases the order id, line values and currency. We do not send your name, email or address."
+msgstr "Si permite las cookies de estadísticas, establecemos durante un año una cookie llamada tryiton_vid con un identificador aleatorio. Nos permite contar las visitas a páginas de producto y los pagos en los que se muestra el botón de prueba, y medir si una prueba ha llevado a añadir el producto al carrito o a comprarlo. Al iniciar el pago enviamos a TryItOn solo el identificador aleatorio y la dirección de nuestra tienda, y en una visita a un producto añadimos el ID del producto. Al añadir al carrito enviamos el ID y el nombre del producto y, en las compras, el ID del pedido, los importes de las líneas y la divisa. No enviamos su nombre, su correo electrónico ni su dirección."
+
+#: src/Privacy/PrivacyHooks.php:159
+msgid "If you use the live try-on, the video from your camera is streamed to the live video service TryItOn uses, for that session only, to show the product on you as you move. TryItOn does not record it."
+msgstr "Si utiliza la prueba en directo, el vídeo de su cámara se transmite al servicio de vídeo en directo que usa TryItOn, solo durante esa sesión, para mostrarle el producto puesto mientras se mueve. TryItOn no lo graba."
+
+#: src/Privacy/PrivacyHooks.php:160
+msgid "If you subscribe to our newsletter in the try-on window, the email address you enter is passed through TryItOn to our email service. TryItOn does not keep it."
+msgstr "Si se suscribe a nuestro boletín en la ventana de prueba, la dirección de correo que introduzca se envía a nuestro servicio de correo a través de TryItOn. TryItOn no la conserva."
+
+#. translators: 1: privacy policy URL, 2: terms URL.
+#: src/Privacy/PrivacyHooks.php:163
+#, php-format
+msgid "See the TryItOn <a href=\"%1$s\">privacy policy</a> and <a href=\"%2$s\">terms</a>."
+msgstr "Consulte la <a href=\"%1$s\">política de privacidad</a> y los <a href=\"%2$s\">términos</a> de TryItOn."
+
+#: src/Privacy/PrivacyHooks.php:167
+#: src/Storefront/Assets.php:68
+msgid "TryItOn Virtual Try-On"
+msgstr "Probador virtual TryItOn"
+
+#: src/Privacy/PrivacyHooks.php:181
+msgid "1 year"
+msgstr "1 año"
+
+#: src/Privacy/PrivacyHooks.php:182
+msgid "Counts product views and checkouts, and links a virtual try-on to a later add to cart or purchase."
+msgstr "Cuenta las visitas a productos y los pagos, y vincula una prueba virtual con una posterior adición al carrito o compra."
+
+#: src/Privacy/PrivacyHooks.php:183
+msgid "A random visitor id"
+msgstr "Un ID de visitante aleatorio"
+
+#: src/Privacy/PrivacyHooks.php:220
+#: src/Privacy/PrivacyHooks.php:243
+msgid "Product"
+msgstr "Producto"
+
+#: src/Privacy/PrivacyHooks.php:221
+msgid "Category"
+msgstr "Categoría"
+
+#: src/Privacy/PrivacyHooks.php:222
+msgid "Status"
+msgstr "Estado"
+
+#: src/Privacy/PrivacyHooks.php:223
+#: src/Privacy/PrivacyHooks.php:250
+msgid "Date"
+msgstr "Fecha"
+
+#: src/Privacy/PrivacyHooks.php:235
+msgid "Saw the try-on button"
+msgstr "Vio el botón de prueba"
+
+#: src/Privacy/PrivacyHooks.php:236
+msgid "Opened the try-on window"
+msgstr "Abrió la ventana de prueba"
+
+#: src/Privacy/PrivacyHooks.php:237
+msgid "Added to cart"
+msgstr "Añadido al carrito"
+
+#: src/Privacy/PrivacyHooks.php:238
+msgid "Bought"
+msgstr "Comprado"
+
+#: src/Privacy/PrivacyHooks.php:248
+msgid "Value"
+msgstr "Valor"
+
+#: src/Storefront/Assets.php:67
+msgid "Close"
+msgstr "Cerrar"
+
+#: src/Storefront/Assets.php:69
+msgid "Discard your try-on?"
+msgstr "¿Descartar tu prueba virtual?"
+
+#: src/Storefront/Assets.php:70
+msgid "It’s still generating. If you leave now, it’ll be discarded."
+msgstr "Aún se está generando. Si sales ahora, se descartará."
+
+#: src/Storefront/Assets.php:71
+msgid "Keep waiting"
+msgstr "Esperar más"
+
+#: src/Storefront/Assets.php:73
+msgid "Try it on"
+msgstr "Pruébatelo"
+
+#: blocks/try-on-button/block.json
+msgctxt "block title"
+msgid "Virtual try-on button"
+msgstr "Botón de prueba virtual"
+
+#: blocks/try-on-button/block.json
+msgctxt "block description"
+msgid "Shows the TryItOn virtual try-on button for the current product."
+msgstr "Muestra el botón de prueba virtual de TryItOn para el producto actual."
+
+#: blocks/try-on-button/block.json
+msgctxt "block keyword"
+msgid "try on"
+msgstr "probarse"
+
+#: blocks/try-on-button/block.json
+msgctxt "block keyword"
+msgid "virtual"
+msgstr "virtual"
+
+#: blocks/try-on-button/block.json
+msgctxt "block keyword"
+msgid "tryiton"
+msgstr "tryiton"
